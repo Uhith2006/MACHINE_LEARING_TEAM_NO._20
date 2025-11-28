@@ -1,0 +1,8 @@
+MITRE,count
+T1105 - File Create/Drop,9334
+T1059 - Command Execution,5841
+T1112 - Registry Modification,2139
+T1041/T1105 - Network Exfil/C2,910
+T1071.004 - DNS C2,149
+Other/Unmapped,141
+T1070.006 - File Timestamp Tampering,136
